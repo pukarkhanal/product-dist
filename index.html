@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Catalog</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="header">
+      <div class="header-inner">
+        <a class="brand" href="./">
+          <span class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
+          <span>Catalog</span>
+        </a>
+        <span class="header-count">10 products</span>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="slideshow" aria-label="Featured products slideshow">
+           <div class="stage">
+             <a id="slide-stage-link" class="stage-link" href="./products/10/" title="Flash Cards Sight Words">
+               <img id="slide-stage-img" class="stage-img" src="https://s.alicdn.com/@sc04/kf/H5ad26fe0ef01493e898b022f5bae02c1M.jpg?avif=close&amp;webp=close" alt="Flash Cards Sight Words" referrerpolicy="no-referrer" />
+             </a>
+             <div id="slide-counter" class="slide-counter">1 / 10</div>
+             <button id="slide-prev" type="button" class="stage-arrow prev" aria-label="Previous product"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+                    <button id="slide-next" type="button" class="stage-arrow next" aria-label="Next product"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+           </div>
+
+           <div class="slide-info">
+             <div class="slide-meta">
+               <div class="badges">
+                 <span id="slide-cat" class="badge-cat">General</span>
+                 <span id="slide-price" class="badge-price hidden"></span>
+                 <span id="slide-photos" class="badge-count">2 photos</span>
+                 <span id="slide-videos" class="badge-count hidden">0 videos</span>
+               </div>
+               <a id="slide-title" class="slide-title" href="./products/10/">Flash Cards Sight Words</a>
+               <p id="slide-desc" class="slide-desc hidden"></p>
+             </div>
+             <a id="slide-cta" class="btn-primary" href="./products/10/">View Product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+           </div>
+
+           <div class="rail-wrap">
+                    <button id="rail-left" type="button" class="rail-btn" aria-label="Scroll thumbnails left"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+                    <div id="slide-rail" class="rail">
+                      
+                        <button type="button" class="rail-item active" data-slide-index="0">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/H5ad26fe0ef01493e898b022f5bae02c1M.jpg?avif=close&amp;webp=close" alt="Flash Cards Sight Words" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">Flash Cards Sight Words</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="1">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/Hf2698492797244deb00150dd8cf8a807F.png?avif=close&amp;webp=close" alt="LED Acrylic Luminous Tracing Drawing Board" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">LED Acrylic Luminous Tracing Drawing Board</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="2">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/Hdc256deab9114fb49f151fff785e95dcL.jpg?avif=close&amp;webp=close" alt="Gesture Sensing Aircraft Flying Doll Toy" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">Gesture Sensing Aircraft Flying Doll Toy</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="3">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/H2260cc136d404b7792c85137193d3294z.jpg?avif=close&amp;webp=close" alt="Kids Light-Emitted Marble Run Race Set" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">Kids Light-Emitted Marble Run Race Set</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="4">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/H987ae6763c8a41539b95f1031a7bf050P.jpg?avif=close&amp;webp=close" alt="DIY Solar Car Science Engineering Toys" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">DIY Solar Car Science Engineering Toys</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="5">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/Ha58f323f1e134efa902cf390dfdda8f4z.jpg?avif=close&amp;webp=close" alt="Supermarket Set Toy Lcd Display the Cash Register" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">Supermarket Set Toy Lcd Display the Cash Register</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="6">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/H03d6d443c400410386bbf32b4d5fd680d.jpg?avif=close&amp;webp=close" alt="Racing Spaceship Adventure Simulation Steering Wheel" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">Racing Spaceship Adventure Simulation Steering Wheel</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="7">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/H977208766ace48e185c4c53bec37dd9bz.jpg?avif=close&amp;webp=close" alt="Kids Simulation Laptop Learning Machine" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">Kids Simulation Laptop Learning Machine</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="8">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/H66b289bb9adc4ec3862f0803a85daf96f.png?avif=close&amp;webp=close" alt="DIY Magnetic Tiles 3D Magnetic Blocks Building" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">DIY Magnetic Tiles 3D Magnetic Blocks Building</span>
+                        </button>
+                        <button type="button" class="rail-item" data-slide-index="9">
+                          <div class="rail-thumb-box">
+                            <img class="rail-thumb" src="https://s.alicdn.com/@sc04/kf/Hff6c48a5a6564b1d8135876ef5e4a6d6y.jpg?avif=close&amp;webp=close" alt="Mini Electric Pottery Wheel Machine" loading="lazy" referrerpolicy="no-referrer" />
+                          </div>
+                          <span class="rail-name">Mini Electric Pottery Wheel Machine</span>
+                        </button>
+                    </div>
+                    <button id="rail-right" type="button" class="rail-btn" aria-label="Scroll thumbnails right"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+                  </div>
+         </section>
+
+      <section class="catalog-section">
+        <div class="catalog-head">
+          <div>
+            <h2 class="catalog-title">All Products</h2>
+            <p class="catalog-sub">Click any product image or title to view full details, photos, and videos.</p>
+          </div>
+          <input id="catalog-search" class="search-input" type="search" placeholder="Search products or SKU..." aria-label="Search products" />
+        </div>
+
+        <div class="pills" id="category-pills">
+           <button type="button" class="pill active" data-cat="All">All</button>
+           <button type="button" class="pill" data-cat="General">General</button>
+         </div>
+
+        <div id="catalog-grid" class="grid">
+          
+      <article class="card" data-category="General" data-search="flash cards sight words general  ">
+        <a class="card-media" href="./products/10/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/H5ad26fe0ef01493e898b022f5bae02c1M.jpg?avif=close&amp;webp=close" alt="Flash Cards Sight Words" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/10/">Flash Cards Sight Words</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #10</span>
+            <a class="card-foot-link" href="./products/10/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="led acrylic luminous tracing drawing board general  ">
+        <a class="card-media" href="./products/9/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/Hf2698492797244deb00150dd8cf8a807F.png?avif=close&amp;webp=close" alt="LED Acrylic Luminous Tracing Drawing Board" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/9/">LED Acrylic Luminous Tracing Drawing Board</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #9</span>
+            <a class="card-foot-link" href="./products/9/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="gesture sensing aircraft flying doll toy general  ">
+        <a class="card-media" href="./products/8/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/Hdc256deab9114fb49f151fff785e95dcL.jpg?avif=close&amp;webp=close" alt="Gesture Sensing Aircraft Flying Doll Toy" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">1 photo</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/8/">Gesture Sensing Aircraft Flying Doll Toy</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #8</span>
+            <a class="card-foot-link" href="./products/8/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="kids light-emitted marble run race set general  ">
+        <a class="card-media" href="./products/7/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/H2260cc136d404b7792c85137193d3294z.jpg?avif=close&amp;webp=close" alt="Kids Light-Emitted Marble Run Race Set" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/7/">Kids Light-Emitted Marble Run Race Set</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #7</span>
+            <a class="card-foot-link" href="./products/7/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="diy solar car science engineering toys general  ">
+        <a class="card-media" href="./products/6/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/H987ae6763c8a41539b95f1031a7bf050P.jpg?avif=close&amp;webp=close" alt="DIY Solar Car Science Engineering Toys" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/6/">DIY Solar Car Science Engineering Toys</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #6</span>
+            <a class="card-foot-link" href="./products/6/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="supermarket set toy lcd display the cash register general  ">
+        <a class="card-media" href="./products/5/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/Ha58f323f1e134efa902cf390dfdda8f4z.jpg?avif=close&amp;webp=close" alt="Supermarket Set Toy Lcd Display the Cash Register" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/5/">Supermarket Set Toy Lcd Display the Cash Register</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #5</span>
+            <a class="card-foot-link" href="./products/5/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="racing spaceship adventure simulation steering wheel general  ">
+        <a class="card-media" href="./products/4/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/H03d6d443c400410386bbf32b4d5fd680d.jpg?avif=close&amp;webp=close" alt="Racing Spaceship Adventure Simulation Steering Wheel" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/4/">Racing Spaceship Adventure Simulation Steering Wheel</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #4</span>
+            <a class="card-foot-link" href="./products/4/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="kids simulation laptop learning machine general  ">
+        <a class="card-media" href="./products/3/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/H977208766ace48e185c4c53bec37dd9bz.jpg?avif=close&amp;webp=close" alt="Kids Simulation Laptop Learning Machine" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/3/">Kids Simulation Laptop Learning Machine</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #3</span>
+            <a class="card-foot-link" href="./products/3/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="diy magnetic tiles 3d magnetic blocks building general  ">
+        <a class="card-media" href="./products/2/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/H66b289bb9adc4ec3862f0803a85daf96f.png?avif=close&amp;webp=close" alt="DIY Magnetic Tiles 3D Magnetic Blocks Building" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/2/">DIY Magnetic Tiles 3D Magnetic Blocks Building</a>
+            
+          </div>
+          
+          <div class="card-foot">
+            <span>ID #2</span>
+            <a class="card-foot-link" href="./products/2/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-category="General" data-search="mini electric pottery wheel machine general dwi diy drawing toys kids mini electric pottery wheel machine stem educational art craft kits home plastic steering wheel ">
+        <a class="card-media" href="./products/1/">
+          <img class="card-img" src="https://s.alicdn.com/@sc04/kf/Hff6c48a5a6564b1d8135876ef5e4a6d6y.jpg?avif=close&amp;webp=close" alt="Mini Electric Pottery Wheel Machine" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="card-cat">General</span>
+          <div class="card-media-counts">
+            <span class="card-media-badge">2 photos</span>
+            
+          </div>
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <a class="card-title" href="./products/1/">Mini Electric Pottery Wheel Machine</a>
+            
+          </div>
+          <p class="card-desc">DWI DIY Drawing Toys Kids Mini Electric Pottery Wheel Machine STEM Educational Art Craft Kits Home Plastic Steering Wheel</p>
+          <div class="card-foot">
+            <span>ID #1</span>
+            <a class="card-foot-link" href="./products/1/">Open details &rarr;</a>
+          </div>
+        </div>
+      </article>
+        </div>
+        <div id="catalog-empty" class="empty-box hidden" style="margin-top:24px;">
+          No products match your filter.
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Product Catalog</footer>
+  </div>
+
+  <script>
+    (function () {
+      var slides = [{"id":10,"name":"Flash Cards Sight Words","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/H5ad26fe0ef01493e898b022f5bae02c1M.jpg?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/10/"},{"id":9,"name":"LED Acrylic Luminous Tracing Drawing Board","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/Hf2698492797244deb00150dd8cf8a807F.png?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/9/"},{"id":8,"name":"Gesture Sensing Aircraft Flying Doll Toy","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/Hdc256deab9114fb49f151fff785e95dcL.jpg?avif=close&webp=close","photoCount":1,"videoCount":0,"href":"./products/8/"},{"id":7,"name":"Kids Light-Emitted Marble Run Race Set","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/H2260cc136d404b7792c85137193d3294z.jpg?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/7/"},{"id":6,"name":"DIY Solar Car Science Engineering Toys","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/H987ae6763c8a41539b95f1031a7bf050P.jpg?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/6/"},{"id":5,"name":"Supermarket Set Toy Lcd Display the Cash Register","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/Ha58f323f1e134efa902cf390dfdda8f4z.jpg?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/5/"},{"id":4,"name":"Racing Spaceship Adventure Simulation Steering Wheel","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/H03d6d443c400410386bbf32b4d5fd680d.jpg?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/4/"},{"id":3,"name":"Kids Simulation Laptop Learning Machine","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/H977208766ace48e185c4c53bec37dd9bz.jpg?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/3/"},{"id":2,"name":"DIY Magnetic Tiles 3D Magnetic Blocks Building","category":"General","price":null,"short_description":"","display_image_url":"https://s.alicdn.com/@sc04/kf/H66b289bb9adc4ec3862f0803a85daf96f.png?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/2/"},{"id":1,"name":"Mini Electric Pottery Wheel Machine","category":"General","price":null,"short_description":"DWI DIY Drawing Toys Kids Mini Electric Pottery Wheel Machine STEM Educational Art Craft Kits Home Plastic Steering Wheel","display_image_url":"https://s.alicdn.com/@sc04/kf/Hff6c48a5a6564b1d8135876ef5e4a6d6y.jpg?avif=close&webp=close","photoCount":2,"videoCount":0,"href":"./products/1/"}];
+      var activeIndex = 0;
+
+      var stageLink = document.getElementById("slide-stage-link");
+      var stageImg = document.getElementById("slide-stage-img");
+      var counter = document.getElementById("slide-counter");
+      var catEl = document.getElementById("slide-cat");
+      var priceEl = document.getElementById("slide-price");
+      var photosEl = document.getElementById("slide-photos");
+      var videosEl = document.getElementById("slide-videos");
+      var titleEl = document.getElementById("slide-title");
+      var descEl = document.getElementById("slide-desc");
+      var ctaEl = document.getElementById("slide-cta");
+      var rail = document.getElementById("slide-rail");
+      var railItems = Array.prototype.slice.call(document.querySelectorAll(".rail-item"));
+
+      function showSlide(index) {
+        if (!slides.length) return;
+        activeIndex = (index + slides.length) % slides.length;
+        var item = slides[activeIndex];
+
+        if (stageLink) { stageLink.href = item.href; stageLink.title = item.name; }
+        if (stageImg) { stageImg.src = item.display_image_url; stageImg.alt = item.name; }
+        if (counter) { counter.textContent = (activeIndex + 1) + " / " + slides.length; }
+        if (catEl) { catEl.textContent = item.category; }
+        if (priceEl) {
+          priceEl.textContent = item.price || "";
+          priceEl.classList.toggle("hidden", !item.price);
+        }
+        if (photosEl) {
+          photosEl.textContent = item.photoCount + (item.photoCount === 1 ? " photo" : " photos");
+        }
+        if (videosEl) {
+          videosEl.textContent = item.videoCount + (item.videoCount === 1 ? " video" : " videos");
+          videosEl.classList.toggle("hidden", item.videoCount <= 0);
+        }
+        if (titleEl) { titleEl.textContent = item.name; titleEl.href = item.href; }
+        if (descEl) {
+          descEl.textContent = item.short_description || "";
+          descEl.classList.toggle("hidden", !item.short_description);
+        }
+        if (ctaEl) { ctaEl.href = item.href; }
+
+        railItems.forEach(function (btn, idx) {
+          var isCur = idx === activeIndex;
+          btn.classList.toggle("active", isCur);
+          if (isCur && btn.scrollIntoView) {
+            btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+          }
+        });
+      }
+
+      var prevBtn = document.getElementById("slide-prev");
+      var nextBtn = document.getElementById("slide-next");
+      if (prevBtn) prevBtn.addEventListener("click", function () { showSlide(activeIndex - 1); });
+      if (nextBtn) nextBtn.addEventListener("click", function () { showSlide(activeIndex + 1); });
+
+      railItems.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var idx = Number(btn.getAttribute("data-slide-index"));
+          if (!isNaN(idx)) showSlide(idx);
+        });
+      });
+
+      var railLeft = document.getElementById("rail-left");
+      var railRight = document.getElementById("rail-right");
+      if (railLeft && rail) railLeft.addEventListener("click", function () { rail.scrollBy({ left: -360, behavior: "smooth" }); });
+      if (railRight && rail) railRight.addEventListener("click", function () { rail.scrollBy({ left: 360, behavior: "smooth" }); });
+
+      window.addEventListener("keydown", function (e) {
+        var tag = e.target && e.target.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+        if (e.key === "ArrowRight") showSlide(activeIndex + 1);
+        if (e.key === "ArrowLeft") showSlide(activeIndex - 1);
+      });
+
+      // Catalog filtering
+      var searchInput = document.getElementById("catalog-search");
+      var pills = Array.prototype.slice.call(document.querySelectorAll("#category-pills .pill"));
+      var cards = Array.prototype.slice.call(document.querySelectorAll("#catalog-grid .card"));
+      var emptyBox = document.getElementById("catalog-empty");
+      var selectedCategory = "All";
+
+      function applyFilter() {
+        var q = searchInput ? searchInput.value.trim().toLowerCase() : "";
+        var visibleCount = 0;
+        cards.forEach(function (card) {
+          var cat = card.getAttribute("data-category") || "";
+          var hay = card.getAttribute("data-search") || "";
+          var okCat = selectedCategory === "All" || cat === selectedCategory;
+          var okQuery = !q || hay.indexOf(q) !== -1;
+          var show = okCat && okQuery;
+          card.classList.toggle("hidden", !show);
+          if (show) visibleCount++;
+        });
+        if (emptyBox) emptyBox.classList.toggle("hidden", visibleCount > 0 || cards.length === 0);
+      }
+
+      if (searchInput) searchInput.addEventListener("input", applyFilter);
+      pills.forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          selectedCategory = pill.getAttribute("data-cat") || "All";
+          pills.forEach(function (p) { p.classList.toggle("active", p === pill); });
+          applyFilter();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

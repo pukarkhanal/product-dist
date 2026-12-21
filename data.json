@@ -1,0 +1,217 @@
+{
+  "generatedAt": "2026-12-21T15:33:17.559Z",
+  "products": [
+    {
+      "id": 10,
+      "name": "Flash Cards Sight Words",
+      "slug": "flash-cards-sight-words-znoua",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/H5ad26fe0ef01493e898b022f5bae02c1M.jpg?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:32:54.982231+00",
+      "media": [
+        {
+          "id": 9,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/Ha378b3ff0ccb4a3e8889dda05e239293D.png?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "LED Acrylic Luminous Tracing Drawing Board",
+      "slug": "led-acrylic-luminous-tracing-drawing-board-snc59",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/Hf2698492797244deb00150dd8cf8a807F.png?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:32:06.102071+00",
+      "media": [
+        {
+          "id": 8,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/Hb648ec8152594eada98ec2ba38dfd3b1o.png?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Gesture Sensing Aircraft Flying Doll Toy",
+      "slug": "gesture-sensing-aircraft-flying-doll-toy-ax2nh",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/Hdc256deab9114fb49f151fff785e95dcL.jpg?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:31:18.042469+00",
+      "media": []
+    },
+    {
+      "id": 7,
+      "name": "Kids Light-Emitted Marble Run Race Set",
+      "slug": "kids-light-emitted-marble-run-race-set-4y1va",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/H2260cc136d404b7792c85137193d3294z.jpg?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:29:56.84944+00",
+      "media": [
+        {
+          "id": 7,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/Hf2747e54f2d84e2eb3d7abb79f5cd915T.png?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "DIY Solar Car Science Engineering Toys",
+      "slug": "diy-solar-car-science-engineering-toys-zwdve",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/H987ae6763c8a41539b95f1031a7bf050P.jpg?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:25:54.954933+00",
+      "media": [
+        {
+          "id": 6,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/H4f963e85dc53415a86fb2ede9894bce7a.jpg?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Supermarket Set Toy Lcd Display the Cash Register",
+      "slug": "supermarket-set-toy-lcd-display-the-cash-register-s32vg",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/Ha58f323f1e134efa902cf390dfdda8f4z.jpg?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:25:05.989006+00",
+      "media": [
+        {
+          "id": 5,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/Hb5ddfe1eb069431f9440e5cbb21ecc2b4.jpg?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Racing Spaceship Adventure Simulation Steering Wheel",
+      "slug": "racing-spaceship-adventure-simulation-steering-wheel-at3jw",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/H03d6d443c400410386bbf32b4d5fd680d.jpg?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:23:48.923952+00",
+      "media": [
+        {
+          "id": 4,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/H0d31660dc1be4ee38f350316fd41785cJ.jpg?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Kids Simulation Laptop Learning Machine",
+      "slug": "kids-simulation-laptop-learning-machine-6hier",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/H977208766ace48e185c4c53bec37dd9bz.jpg?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:13:03.157257+00",
+      "media": [
+        {
+          "id": 3,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/Ha0170502e895463dac04fe51a2d7a7eaO.jpg?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "DIY Magnetic Tiles 3D Magnetic Blocks Building",
+      "slug": "diy-magnetic-tiles-3d-magnetic-blocks-building-deet1",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/H66b289bb9adc4ec3862f0803a85daf96f.png?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 15:00:08.973523+00",
+      "media": [
+        {
+          "id": 2,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/H3d0d82a59ec049328272d111407ab28bq.jpg?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Mini Electric Pottery Wheel Machine",
+      "slug": "mini-electric-pottery-wheel-machine-i94ck",
+      "category": "General",
+      "price": null,
+      "sku": null,
+      "short_description": "DWI DIY Drawing Toys Kids Mini Electric Pottery Wheel Machine STEM Educational Art Craft Kits Home Plastic Steering Wheel",
+      "description": "",
+      "display_image_url": "https://s.alicdn.com/@sc04/kf/Hff6c48a5a6564b1d8135876ef5e4a6d6y.jpg?avif=close&webp=close",
+      "featured": true,
+      "created_at": "2026-12-21 14:58:17.104208+00",
+      "media": [
+        {
+          "id": 1,
+          "media_type": "image",
+          "url": "https://s.alicdn.com/@sc04/kf/Hfb757f87e11d4fc29dd8e7d4bc5ef9a9L.jpg?avif=close&webp=close",
+          "caption": "",
+          "sort_order": 0
+        }
+      ]
+    }
+  ]
+}
